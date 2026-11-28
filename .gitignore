@@ -1,0 +1,16 @@
+work
+data/
+/runs/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pt
+*.pth
+*.aux
+*.log
+*.out
+/results/*
+!/results/official/
+!/results/figures/
+!/results/saturation-confirm/
+!/results/paired-transfer-test.json

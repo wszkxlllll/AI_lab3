@@ -1,0 +1,86 @@
+{
+  "selected": "resnet50-pretrained-128-s66",
+  "rule": "highest_explore_accuracy",
+  "models": [
+    {
+      "roles": [
+        "cnn"
+      ],
+      "run": "cnn-lr0.1-wd0.0001-s66",
+      "epoch": 148,
+      "explore_accuracy": 0.9306666666666666,
+      "checkpoint": "runs/cnn-lr0.1-wd0.0001-s66/best.pt",
+      "sha256": "3479c1aebbc2461d74b81e262c3e18e4b9231adfb832f795d77024ecc0e18133"
+    },
+    {
+      "roles": [
+        "resnet32"
+      ],
+      "run": "resnet32-lr0.1-wd0.0001-s66",
+      "epoch": 141,
+      "explore_accuracy": 0.9403333333333334,
+      "checkpoint": "runs/resnet32-lr0.1-wd0.0001-s66/best.pt",
+      "sha256": "5a80ad8457f2f254900940ec8b99b0dbc2706ca4b6bf728efd7aefa1dfa87662"
+    },
+    {
+      "roles": [
+        "random"
+      ],
+      "run": "resnet-random-lr0.03-wd0.0001-s66",
+      "epoch": 64,
+      "explore_accuracy": 0.915,
+      "checkpoint": "runs/resnet-random-lr0.03-wd0.0001-s66/best.pt",
+      "sha256": "b8e55a37216128fadd51f38311aac55da64053019aa113b350e0c829337afdcd"
+    },
+    {
+      "roles": [
+        "pretrained"
+      ],
+      "run": "resnet-pretrained-lr0.01-wd0.0001-s66",
+      "epoch": 77,
+      "explore_accuracy": 0.9566666666666667,
+      "checkpoint": "runs/resnet-pretrained-lr0.01-wd0.0001-s66/best.pt",
+      "sha256": "de0221ff3a068b46e54ecc3f354ededa10e1d3f94dcd6321ec45f4986893eaf8"
+    },
+    {
+      "roles": [
+        "resnet50"
+      ],
+      "run": "resnet50-pretrained-128-s66",
+      "epoch": 41,
+      "explore_accuracy": 0.9816666666666667,
+      "checkpoint": "runs/resnet50-pretrained-128-s66/best.pt",
+      "sha256": "be61cfd5ba5aff0854ebef54b3383246f1ada406834c48392294bbe683eba372"
+    },
+    {
+      "roles": [
+        "random_matched"
+      ],
+      "run": "resnet-random-lr0.01-wd0.0001-s66",
+      "epoch": 79,
+      "explore_accuracy": 0.9063333333333333,
+      "checkpoint": "runs/resnet-random-lr0.01-wd0.0001-s66/best.pt",
+      "sha256": "b7032f7f94ce9bd76137336424a14384953bb035b42f18d13da9fdacf1b02c0c"
+    },
+    {
+      "roles": [
+        "smoothing"
+      ],
+      "run": "resnet-pretrained-lr0.01-wd0.0001-s66-smooth0.05",
+      "epoch": 50,
+      "explore_accuracy": 0.957,
+      "checkpoint": "runs/resnet-pretrained-lr0.01-wd0.0001-s66-smooth0.05/best.pt",
+      "sha256": "2fdf0843b2a1ffe706da0ab92cb7737090e49d2cc442afffbccccff3a4b4999c"
+    },
+    {
+      "roles": [
+        "blurpool"
+      ],
+      "run": "cnn-blur-first-s66",
+      "epoch": 125,
+      "explore_accuracy": 0.9206666666666666,
+      "checkpoint": "runs/cnn-blur-first-s66/best.pt",
+      "sha256": "95dc0ea0c178d8868d8d8993d65f1b6b3936e675af03e2d6994312260ad7094e"
+    }
+  ]
+}

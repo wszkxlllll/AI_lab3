@@ -1,0 +1,71 @@
+\documentclass[UTF8,a4paper,10pt,fontset=fandol]{ctexart}
+\usepackage[top=15mm,bottom=16mm,left=17mm,right=17mm]{geometry}
+\usepackage{amsmath,booktabs,graphicx,caption,array,tabularx,etoolbox}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,urlcolor=MidnightBlue,citecolor=MidnightBlue]{hyperref}
+\hypersetup{pdftitle={CIFAR-10 图像分类实验},pdfauthor={周可轩}}
+\captionsetup{font=small,skip=4pt,hypcap=false,labelsep=quad}
+\ctexset{
+  section={format=\large\bfseries,beforeskip=7pt,afterskip=4pt},
+  subsection={format=\normalsize\bfseries,beforeskip=6pt,afterskip=3pt}
+}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{3pt}
+\setlength{\tabcolsep}{5pt}
+\linespread{1.05}
+\newcommand{\RepoURL}{https://github.com/wszkxlllll/AI_lab3}
+\newcommand{\plot}[3]{\begin{center}
+  \includegraphics[width=#2\linewidth]{../results/figures/#1.pdf}
+  \captionof{figure}{#3}
+\end{center}}
+
+\begin{document}
+\pagestyle{plain}
+\noindent 代码\quad\ifdefempty{\RepoURL}{\texttt{lab3}（随报告提供）}{\expandafter\url\expandafter{\RepoURL}}
+\begin{center}
+{\LARGE\bfseries CIFAR-10 图像分类实验}\\[6pt]
+周可轩 \qquad 10234700473
+\end{center}
+
+\noindent\textbf{摘要}\quad 本次实验在 CIFAR-10 上训练自建 CNN，比较小图结构调整与 ImageNet 预训练的效果。自建 CNN 和小图 ResNet-18 从头训练后的测试准确率分别为 92.42\% 和 94.34\%，预训练 ResNet-50 达到 \textbf{97.42\%}（9,742/10,000）。另外用平滑池化、饱和度增强和标签平滑，分别检查图像平移、变色和预测置信度。
+
+\section*{1\quad 数据与模型}
+\input{overview.tex}
+\input{methods.tex}
+
+\clearpage
+\section*{2\quad 训练配置与参数选择}
+\input{selection.tex}
+\plot{training}{.96}{虚线对应裁剪和翻转后的训练图，实线对应 3,000 张验证图。损失均为普通交叉熵。}
+CNN 第 160 轮的训练准确率接近 100\%，验证准确率为 92.83\%。后半程训练损失继续下降，验证损失变化较小，说明继续训练主要改善了训练图上的表现，后期已有过拟合迹象。第 148 轮的验证准确率最高，为 93.07\%，因此采用该轮权重。
+
+为缩小训练与验证的差距，我试了 Dropout。在训练时随机将部分通道置零，概率取 0、0.2、0.4，最佳验证准确率分别为 93.07\%、92.43\%、92.33\%，最终取 0。
+\input{calibration.tex}
+
+\clearpage
+\section*{3\quad 小图结构调整与 ImageNet 预训练}
+\input{transfer.tex}
+
+\clearpage
+\section*{4\quad 图像平移与饱和度对照}
+从验证集取 CNN 和 ResNet-50 都答对的 2,772 张图。每张图向四个方向各移动一像素，共测 11,088 次，CNN 和 ResNet-50 分别错了 178 和 34 次。把同一批图分别调淡和调浓，共测 5,544 次，两组错了 78 和 18 次。我据此试了两项改动，一项改 CNN 的第一次池化，另一项在训练中随机调整颜色浓淡。
+\input{pooling.tex}
+\input{color.tex}
+
+\clearpage
+\section*{5\quad 测试结果与错例}
+\begin{center}
+\begin{minipage}[t]{.55\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth]{../results/figures/test-confusion.pdf}
+\captionof{figure}{官方测试的混淆矩阵。左边是图片的真实类别，下边是模型给出的类别。每行有 1,000 张图，对角线上的数是该类的准确率。}
+\end{minipage}\hfill
+\begin{minipage}[t]{.41\linewidth}\vspace{0pt}
+\setlength{\parindent}{0pt}
+\input{test-analysis.tex}
+\end{minipage}
+\end{center}
+\plot{examples}{.83}{图中的基线是 CNN，对照是 ResNet-50。从换模型后答对、仍答错和新答错的猫图中，各取编号最小的一张。}
+第一张在 CNN 里最像训练图中的一只狗，到 ResNet-50 里最像一只猫，预测也改对了。第二张主要露出脸，两个模型都认成狗。第三张的猫只占一小块，ResNet-50 把它认成了鸟。逐张对比同一批 3,000 张验证图，ResNet-50 改对 173 张，也新错 20 张。
+{\footnotesize\input{references.tex}}
+
+\end{document}

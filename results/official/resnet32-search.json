@@ -1,0 +1,94 @@
+[
+  {
+    "config": {
+      "name": "resnet32-lr0.1-wd0.0005-s66",
+      "arch": "resnet32",
+      "pretrained": false,
+      "size": 32,
+      "epochs": 160,
+      "batch": 128,
+      "lr": 0.1,
+      "decay": 0.0005,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 66,
+      "warmup": 5,
+      "head_epochs": 0,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "cifar"
+    },
+    "last_accuracy": 0.826,
+    "best_accuracy": 0.8726666666666667,
+    "best_epoch": 35
+  },
+  {
+    "config": {
+      "name": "resnet32-lr0.1-wd0.0001-s66",
+      "arch": "resnet32",
+      "pretrained": false,
+      "size": 32,
+      "epochs": 160,
+      "batch": 128,
+      "lr": 0.1,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 66,
+      "warmup": 5,
+      "head_epochs": 0,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "cifar"
+    },
+    "last_accuracy": 0.8953333333333333,
+    "best_accuracy": 0.9123333333333333,
+    "best_epoch": 39
+  },
+  {
+    "config": {
+      "name": "resnet32-lr0.03-wd0.0005-s66",
+      "arch": "resnet32",
+      "pretrained": false,
+      "size": 32,
+      "epochs": 160,
+      "batch": 128,
+      "lr": 0.03,
+      "decay": 0.0005,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 66,
+      "warmup": 5,
+      "head_epochs": 0,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "cifar"
+    },
+    "last_accuracy": 0.8933333333333333,
+    "best_accuracy": 0.8933333333333333,
+    "best_epoch": 40
+  },
+  {
+    "config": {
+      "name": "resnet32-lr0.03-wd0.0001-s66",
+      "arch": "resnet32",
+      "pretrained": false,
+      "size": 32,
+      "epochs": 160,
+      "batch": 128,
+      "lr": 0.03,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 66,
+      "warmup": 5,
+      "head_epochs": 0,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "cifar"
+    },
+    "last_accuracy": 0.899,
+    "best_accuracy": 0.9026666666666666,
+    "best_epoch": 39
+  }
+]

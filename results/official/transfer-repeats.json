@@ -1,0 +1,140 @@
+[
+  {
+    "config": {
+      "name": "resnet-pretrained-lr0.01-wd0.0001-s88",
+      "arch": "resnet",
+      "pretrained": true,
+      "size": 96,
+      "epochs": 80,
+      "batch": 128,
+      "lr": 0.01,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 88,
+      "warmup": 5,
+      "head_epochs": 2,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "imagenet"
+    },
+    "last_accuracy": 0.9536666666666667,
+    "best_accuracy": 0.9556666666666667,
+    "best_epoch": 60
+  },
+  {
+    "config": {
+      "name": "resnet-random-lr0.01-wd0.0001-s88",
+      "arch": "resnet",
+      "pretrained": false,
+      "size": 96,
+      "epochs": 80,
+      "batch": 128,
+      "lr": 0.01,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 88,
+      "warmup": 5,
+      "head_epochs": 2,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "imagenet"
+    },
+    "last_accuracy": 0.8983333333333333,
+    "best_accuracy": 0.9003333333333333,
+    "best_epoch": 71
+  },
+  {
+    "config": {
+      "name": "resnet-pretrained-lr0.01-wd0.0001-s88-smooth0.05",
+      "arch": "resnet",
+      "pretrained": true,
+      "size": 96,
+      "epochs": 80,
+      "batch": 128,
+      "lr": 0.01,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.05,
+      "seed": 88,
+      "warmup": 5,
+      "head_epochs": 2,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "imagenet"
+    },
+    "last_accuracy": 0.956,
+    "best_accuracy": 0.958,
+    "best_epoch": 44
+  },
+  {
+    "config": {
+      "name": "resnet-pretrained-lr0.01-wd0.0001-s99",
+      "arch": "resnet",
+      "pretrained": true,
+      "size": 96,
+      "epochs": 80,
+      "batch": 128,
+      "lr": 0.01,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 99,
+      "warmup": 5,
+      "head_epochs": 2,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "imagenet"
+    },
+    "last_accuracy": 0.9526666666666667,
+    "best_accuracy": 0.953,
+    "best_epoch": 64
+  },
+  {
+    "config": {
+      "name": "resnet-random-lr0.01-wd0.0001-s99",
+      "arch": "resnet",
+      "pretrained": false,
+      "size": 96,
+      "epochs": 80,
+      "batch": 128,
+      "lr": 0.01,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 99,
+      "warmup": 5,
+      "head_epochs": 2,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "imagenet"
+    },
+    "last_accuracy": 0.8996666666666666,
+    "best_accuracy": 0.9,
+    "best_epoch": 79
+  },
+  {
+    "config": {
+      "name": "resnet-pretrained-lr0.01-wd0.0001-s99-smooth0.05",
+      "arch": "resnet",
+      "pretrained": true,
+      "size": 96,
+      "epochs": 80,
+      "batch": 128,
+      "lr": 0.01,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.05,
+      "seed": 99,
+      "warmup": 5,
+      "head_epochs": 2,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "imagenet"
+    },
+    "last_accuracy": 0.957,
+    "best_accuracy": 0.959,
+    "best_epoch": 79
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "split": "test",
+  "baseline": "resnet-random-lr0.01-wd0.0001-s66",
+  "comparison": "resnet-pretrained-lr0.01-wd0.0001-s66",
+  "change_by_class": [
+    {
+      "label": "飞机",
+      "count": 1000,
+      "both_right": 889,
+      "got_right": 76,
+      "got_wrong": 16,
+      "both_wrong": 19
+    },
+    {
+      "label": "汽车",
+      "count": 1000,
+      "both_right": 953,
+      "got_right": 25,
+      "got_wrong": 9,
+      "both_wrong": 13
+    },
+    {
+      "label": "鸟",
+      "count": 1000,
+      "both_right": 824,
+      "got_right": 117,
+      "got_wrong": 14,
+      "both_wrong": 45
+    },
+    {
+      "label": "猫",
+      "count": 1000,
+      "both_right": 751,
+      "got_right": 142,
+      "got_wrong": 39,
+      "both_wrong": 68
+    },
+    {
+      "label": "鹿",
+      "count": 1000,
+      "both_right": 891,
+      "got_right": 70,
+      "got_wrong": 14,
+      "both_wrong": 25
+    },
+    {
+      "label": "狗",
+      "count": 1000,
+      "both_right": 826,
+      "got_right": 99,
+      "got_wrong": 27,
+      "both_wrong": 48
+    },
+    {
+      "label": "青蛙",
+      "count": 1000,
+      "both_right": 920,
+      "got_right": 65,
+      "got_wrong": 6,
+      "both_wrong": 9
+    },
+    {
+      "label": "马",
+      "count": 1000,
+      "both_right": 910,
+      "got_right": 62,
+      "got_wrong": 7,
+      "both_wrong": 21
+    },
+    {
+      "label": "船",
+      "count": 1000,
+      "both_right": 947,
+      "got_right": 33,
+      "got_wrong": 6,
+      "both_wrong": 14
+    },
+    {
+      "label": "卡车",
+      "count": 1000,
+      "both_right": 934,
+      "got_right": 29,
+      "got_wrong": 13,
+      "both_wrong": 24
+    }
+  ],
+  "paired_interval": {
+    "gain": 0.0567,
+    "low": 0.0511,
+    "high": 0.0622,
+    "resamples": 2000
+  }
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "config": {
+      "name": "resnet50-pretrained-96-s66",
+      "arch": "resnet50",
+      "pretrained": true,
+      "size": 96,
+      "epochs": 60,
+      "batch": 128,
+      "lr": 0.015,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 66,
+      "warmup": 5,
+      "head_epochs": 2,
+      "head_scale": 3.0,
+      "padding": 4,
+      "normalization": "imagenet"
+    },
+    "last_accuracy": 0.9636666666666667,
+    "best_accuracy": 0.9636666666666667,
+    "best_epoch": 15
+  },
+  {
+    "config": {
+      "name": "resnet50-pretrained-128-s66",
+      "arch": "resnet50",
+      "pretrained": true,
+      "size": 128,
+      "epochs": 60,
+      "batch": 128,
+      "lr": 0.015,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 66,
+      "warmup": 5,
+      "head_epochs": 2,
+      "head_scale": 3.0,
+      "padding": 4,
+      "normalization": "imagenet"
+    },
+    "last_accuracy": 0.965,
+    "best_accuracy": 0.969,
+    "best_epoch": 13
+  }
+]

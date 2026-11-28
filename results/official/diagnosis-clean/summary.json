@@ -1,0 +1,705 @@
+{
+  "split": "explore",
+  "checkpoints": [
+    "work/runs/cnn-lr0.1-wd0.0001-s66/best.pt",
+    "work/runs/resnet50-pretrained-128-s66/best.pt"
+  ],
+  "names": [
+    "cnn-lr0.1-wd0.0001-s66",
+    "resnet50-pretrained-128-s66"
+  ],
+  "epochs": [
+    148,
+    41
+  ],
+  "metrics": [
+    {
+      "count": 3000,
+      "correct": 2792,
+      "accuracy": 0.9306666666666666,
+      "cross_entropy": 0.3141081631183624,
+      "high_confidence_errors": 102,
+      "calibration_error": 0.04223632553219795,
+      "confusion": [
+        [
+          283,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0,
+          9,
+          4
+        ],
+        [
+          2,
+          289,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          7
+        ],
+        [
+          7,
+          0,
+          271,
+          4,
+          3,
+          3,
+          6,
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          2,
+          9,
+          258,
+          2,
+          17,
+          5,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          7,
+          5,
+          275,
+          2,
+          5,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          13,
+          2,
+          272,
+          0,
+          8,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          5,
+          7,
+          0,
+          4,
+          280,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          5,
+          7,
+          5,
+          0,
+          281,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          294,
+          2
+        ],
+        [
+          1,
+          6,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          289
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 300,
+          "correct": 283,
+          "accuracy": 0.9433333333333334
+        },
+        {
+          "name": "汽车",
+          "count": 300,
+          "correct": 289,
+          "accuracy": 0.9633333333333334
+        },
+        {
+          "name": "鸟",
+          "count": 300,
+          "correct": 271,
+          "accuracy": 0.9033333333333333
+        },
+        {
+          "name": "猫",
+          "count": 300,
+          "correct": 258,
+          "accuracy": 0.86
+        },
+        {
+          "name": "鹿",
+          "count": 300,
+          "correct": 275,
+          "accuracy": 0.9166666666666666
+        },
+        {
+          "name": "狗",
+          "count": 300,
+          "correct": 272,
+          "accuracy": 0.9066666666666666
+        },
+        {
+          "name": "青蛙",
+          "count": 300,
+          "correct": 280,
+          "accuracy": 0.9333333333333333
+        },
+        {
+          "name": "马",
+          "count": 300,
+          "correct": 281,
+          "accuracy": 0.9366666666666666
+        },
+        {
+          "name": "船",
+          "count": 300,
+          "correct": 294,
+          "accuracy": 0.98
+        },
+        {
+          "name": "卡车",
+          "count": 300,
+          "correct": 289,
+          "accuracy": 0.9633333333333334
+        }
+      ]
+    },
+    {
+      "count": 3000,
+      "correct": 2945,
+      "accuracy": 0.9816666666666667,
+      "cross_entropy": 0.08140106499195099,
+      "high_confidence_errors": 29,
+      "calibration_error": 0.012882557610670744,
+      "confusion": [
+        [
+          295,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          293,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          6
+        ],
+        [
+          2,
+          0,
+          295,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          286,
+          1,
+          8,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          292,
+          0,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          4,
+          0,
+          293,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          298,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          2,
+          0,
+          0,
+          295,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          299,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          299
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 300,
+          "correct": 295,
+          "accuracy": 0.9833333333333333
+        },
+        {
+          "name": "汽车",
+          "count": 300,
+          "correct": 293,
+          "accuracy": 0.9766666666666667
+        },
+        {
+          "name": "鸟",
+          "count": 300,
+          "correct": 295,
+          "accuracy": 0.9833333333333333
+        },
+        {
+          "name": "猫",
+          "count": 300,
+          "correct": 286,
+          "accuracy": 0.9533333333333334
+        },
+        {
+          "name": "鹿",
+          "count": 300,
+          "correct": 292,
+          "accuracy": 0.9733333333333334
+        },
+        {
+          "name": "狗",
+          "count": 300,
+          "correct": 293,
+          "accuracy": 0.9766666666666667
+        },
+        {
+          "name": "青蛙",
+          "count": 300,
+          "correct": 298,
+          "accuracy": 0.9933333333333333
+        },
+        {
+          "name": "马",
+          "count": 300,
+          "correct": 295,
+          "accuracy": 0.9833333333333333
+        },
+        {
+          "name": "船",
+          "count": 300,
+          "correct": 299,
+          "accuracy": 0.9966666666666667
+        },
+        {
+          "name": "卡车",
+          "count": 300,
+          "correct": 299,
+          "accuracy": 0.9966666666666667
+        }
+      ]
+    }
+  ],
+  "change_by_class": [
+    {
+      "label": "飞机",
+      "count": 300,
+      "both_right": 281,
+      "got_right": 14,
+      "got_wrong": 2,
+      "both_wrong": 3
+    },
+    {
+      "label": "汽车",
+      "count": 300,
+      "both_right": 287,
+      "got_right": 6,
+      "got_wrong": 2,
+      "both_wrong": 5
+    },
+    {
+      "label": "鸟",
+      "count": 300,
+      "both_right": 269,
+      "got_right": 26,
+      "got_wrong": 2,
+      "both_wrong": 3
+    },
+    {
+      "label": "猫",
+      "count": 300,
+      "both_right": 253,
+      "got_right": 33,
+      "got_wrong": 5,
+      "both_wrong": 9
+    },
+    {
+      "label": "鹿",
+      "count": 300,
+      "both_right": 271,
+      "got_right": 21,
+      "got_wrong": 4,
+      "both_wrong": 4
+    },
+    {
+      "label": "狗",
+      "count": 300,
+      "both_right": 270,
+      "got_right": 23,
+      "got_wrong": 2,
+      "both_wrong": 5
+    },
+    {
+      "label": "青蛙",
+      "count": 300,
+      "both_right": 279,
+      "got_right": 19,
+      "got_wrong": 1,
+      "both_wrong": 1
+    },
+    {
+      "label": "马",
+      "count": 300,
+      "both_right": 279,
+      "got_right": 16,
+      "got_wrong": 2,
+      "both_wrong": 3
+    },
+    {
+      "label": "船",
+      "count": 300,
+      "both_right": 294,
+      "got_right": 5,
+      "got_wrong": 0,
+      "both_wrong": 1
+    },
+    {
+      "label": "卡车",
+      "count": 300,
+      "both_right": 289,
+      "got_right": 10,
+      "got_wrong": 0,
+      "both_wrong": 1
+    }
+  ],
+  "paired_interval": {
+    "gain": 0.051,
+    "low": 0.042,
+    "high": 0.06,
+    "resamples": 2000
+  },
+  "pair": {
+    "true": 3,
+    "confused": 5,
+    "rescued": 13
+  },
+  "cases": [
+    {
+      "kind": "纠正",
+      "index": 3927,
+      "true": 3,
+      "baseline": 5,
+      "comparison": 3,
+      "baseline_confidence": 0.8519527316093445,
+      "comparison_confidence": 0.9999655485153198
+    },
+    {
+      "kind": "仍错",
+      "index": 17646,
+      "true": 3,
+      "baseline": 5,
+      "comparison": 5,
+      "baseline_confidence": 0.5066619515419006,
+      "comparison_confidence": 0.9118824005126953
+    },
+    {
+      "kind": "新错",
+      "index": 1070,
+      "true": 3,
+      "baseline": 3,
+      "comparison": 2,
+      "baseline_confidence": 0.9392966032028198,
+      "comparison_confidence": 0.558001697063446
+    },
+    {
+      "kind": "都正确",
+      "index": 446,
+      "true": 3,
+      "baseline": 3,
+      "comparison": 3,
+      "baseline_confidence": 0.9999938011169434,
+      "comparison_confidence": 0.9993268251419067
+    }
+  ],
+  "perturbations": [
+    [
+      {
+        "change": "shift_up",
+        "accuracy": 0.9293333333333333,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 48
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 6
+        },
+        "same_prediction": 0.9633333333333334
+      },
+      {
+        "change": "shift_down",
+        "accuracy": 0.9263333333333333,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 47
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 6
+        },
+        "same_prediction": 0.9676666666666667
+      },
+      {
+        "change": "shift_left",
+        "accuracy": 0.925,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 43
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 8
+        },
+        "same_prediction": 0.9693333333333334
+      },
+      {
+        "change": "shift_right",
+        "accuracy": 0.93,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 40
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 7
+        },
+        "same_prediction": 0.968
+      },
+      {
+        "change": "sat_0.65",
+        "accuracy": 0.922,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 41
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 5
+        },
+        "same_prediction": 0.9746666666666667
+      },
+      {
+        "change": "sat_1.35",
+        "accuracy": 0.926,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 37
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 9
+        },
+        "same_prediction": 0.9763333333333334
+      }
+    ],
+    [
+      {
+        "change": "shift_up",
+        "accuracy": 0.9776666666666667,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 10
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 4
+        },
+        "same_prediction": 0.9863333333333333
+      },
+      {
+        "change": "shift_down",
+        "accuracy": 0.978,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 9
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 1
+        },
+        "same_prediction": 0.986
+      },
+      {
+        "change": "shift_left",
+        "accuracy": 0.9793333333333333,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 8
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 2
+        },
+        "same_prediction": 0.9896666666666667
+      },
+      {
+        "change": "shift_right",
+        "accuracy": 0.9796666666666667,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 7
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 1
+        },
+        "same_prediction": 0.9896666666666667
+      },
+      {
+        "change": "sat_0.65",
+        "accuracy": 0.9783333333333334,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 8
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 0
+        },
+        "same_prediction": 0.99
+      },
+      {
+        "change": "sat_1.35",
+        "accuracy": 0.978,
+        "both_clean_right": {
+          "count": 2772,
+          "lost": 10
+        },
+        "focus_clean_right": {
+          "count": 253,
+          "lost": 2
+        },
+        "same_prediction": 0.9916666666666667
+      }
+    ]
+  ],
+  "shift_risk": {
+    "count": 2772,
+    "baseline": 0.016053391053391052,
+    "comparison": 0.0030663780663780665,
+    "delta": {
+      "gain": -0.012987012987012988,
+      "low": -0.016323953823953824,
+      "high": -0.00965007215007215,
+      "resamples": 2000
+    }
+  }
+}

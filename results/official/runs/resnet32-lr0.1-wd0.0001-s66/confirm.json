@@ -1,0 +1,215 @@
+{
+  "count": 2000,
+  "correct": 1901,
+  "accuracy": 0.9505,
+  "cross_entropy": 0.24168023467063904,
+  "high_confidence_errors": 54,
+  "calibration_error": 0.035459013998508454,
+  "confusion": [
+    [
+      196,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      196,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    [
+      4,
+      0,
+      181,
+      5,
+      2,
+      2,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      179,
+      2,
+      9,
+      5,
+      0,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      3,
+      1,
+      193,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      18,
+      0,
+      177,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      195,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      3,
+      0,
+      1,
+      0,
+      194,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      196,
+      1
+    ],
+    [
+      0,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      194
+    ]
+  ],
+  "per_class": [
+    {
+      "name": "飞机",
+      "count": 200,
+      "correct": 196,
+      "accuracy": 0.98
+    },
+    {
+      "name": "汽车",
+      "count": 200,
+      "correct": 196,
+      "accuracy": 0.98
+    },
+    {
+      "name": "鸟",
+      "count": 200,
+      "correct": 181,
+      "accuracy": 0.905
+    },
+    {
+      "name": "猫",
+      "count": 200,
+      "correct": 179,
+      "accuracy": 0.895
+    },
+    {
+      "name": "鹿",
+      "count": 200,
+      "correct": 193,
+      "accuracy": 0.965
+    },
+    {
+      "name": "狗",
+      "count": 200,
+      "correct": 177,
+      "accuracy": 0.885
+    },
+    {
+      "name": "青蛙",
+      "count": 200,
+      "correct": 195,
+      "accuracy": 0.975
+    },
+    {
+      "name": "马",
+      "count": 200,
+      "correct": 194,
+      "accuracy": 0.97
+    },
+    {
+      "name": "船",
+      "count": 200,
+      "correct": 196,
+      "accuracy": 0.98
+    },
+    {
+      "name": "卡车",
+      "count": 200,
+      "correct": 194,
+      "accuracy": 0.97
+    }
+  ],
+  "epoch": 141,
+  "split": "confirm",
+  "config": {
+    "name": "resnet32-lr0.1-wd0.0001-s66",
+    "arch": "resnet32",
+    "pretrained": false,
+    "size": 32,
+    "epochs": 160,
+    "batch": 128,
+    "lr": 0.1,
+    "decay": 0.0001,
+    "dropout": 0.0,
+    "smooth": 0.0,
+    "seed": 66,
+    "warmup": 5,
+    "head_epochs": 0,
+    "head_scale": 1.0,
+    "padding": 4,
+    "normalization": "cifar"
+  },
+  "device": "cuda",
+  "parameters": 11173962,
+  "predict_seconds": 0.05451602675020695
+}

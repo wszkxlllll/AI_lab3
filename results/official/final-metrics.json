@@ -1,0 +1,3532 @@
+{
+  "selection": {
+    "selected": "resnet50-pretrained-128-s66",
+    "rule": "highest_explore_accuracy",
+    "models": [
+      {
+        "roles": [
+          "cnn"
+        ],
+        "run": "cnn-lr0.1-wd0.0001-s66",
+        "epoch": 148,
+        "explore_accuracy": 0.9306666666666666,
+        "checkpoint": "runs/cnn-lr0.1-wd0.0001-s66/best.pt",
+        "sha256": "3479c1aebbc2461d74b81e262c3e18e4b9231adfb832f795d77024ecc0e18133"
+      },
+      {
+        "roles": [
+          "resnet32"
+        ],
+        "run": "resnet32-lr0.1-wd0.0001-s66",
+        "epoch": 141,
+        "explore_accuracy": 0.9403333333333334,
+        "checkpoint": "runs/resnet32-lr0.1-wd0.0001-s66/best.pt",
+        "sha256": "5a80ad8457f2f254900940ec8b99b0dbc2706ca4b6bf728efd7aefa1dfa87662"
+      },
+      {
+        "roles": [
+          "random"
+        ],
+        "run": "resnet-random-lr0.03-wd0.0001-s66",
+        "epoch": 64,
+        "explore_accuracy": 0.915,
+        "checkpoint": "runs/resnet-random-lr0.03-wd0.0001-s66/best.pt",
+        "sha256": "b8e55a37216128fadd51f38311aac55da64053019aa113b350e0c829337afdcd"
+      },
+      {
+        "roles": [
+          "pretrained"
+        ],
+        "run": "resnet-pretrained-lr0.01-wd0.0001-s66",
+        "epoch": 77,
+        "explore_accuracy": 0.9566666666666667,
+        "checkpoint": "runs/resnet-pretrained-lr0.01-wd0.0001-s66/best.pt",
+        "sha256": "de0221ff3a068b46e54ecc3f354ededa10e1d3f94dcd6321ec45f4986893eaf8"
+      },
+      {
+        "roles": [
+          "resnet50"
+        ],
+        "run": "resnet50-pretrained-128-s66",
+        "epoch": 41,
+        "explore_accuracy": 0.9816666666666667,
+        "checkpoint": "runs/resnet50-pretrained-128-s66/best.pt",
+        "sha256": "be61cfd5ba5aff0854ebef54b3383246f1ada406834c48392294bbe683eba372"
+      },
+      {
+        "roles": [
+          "random_matched"
+        ],
+        "run": "resnet-random-lr0.01-wd0.0001-s66",
+        "epoch": 79,
+        "explore_accuracy": 0.9063333333333333,
+        "checkpoint": "runs/resnet-random-lr0.01-wd0.0001-s66/best.pt",
+        "sha256": "b7032f7f94ce9bd76137336424a14384953bb035b42f18d13da9fdacf1b02c0c"
+      },
+      {
+        "roles": [
+          "smoothing"
+        ],
+        "run": "resnet-pretrained-lr0.01-wd0.0001-s66-smooth0.05",
+        "epoch": 50,
+        "explore_accuracy": 0.957,
+        "checkpoint": "runs/resnet-pretrained-lr0.01-wd0.0001-s66-smooth0.05/best.pt",
+        "sha256": "2fdf0843b2a1ffe706da0ab92cb7737090e49d2cc442afffbccccff3a4b4999c"
+      },
+      {
+        "roles": [
+          "blurpool"
+        ],
+        "run": "cnn-blur-first-s66",
+        "epoch": 125,
+        "explore_accuracy": 0.9206666666666666,
+        "checkpoint": "runs/cnn-blur-first-s66/best.pt",
+        "sha256": "95dc0ea0c178d8868d8d8993d65f1b6b3936e675af03e2d6994312260ad7094e"
+      }
+    ]
+  },
+  "confirmation": [
+    {
+      "count": 2000,
+      "correct": 1868,
+      "accuracy": 0.934,
+      "cross_entropy": 0.3172493278980255,
+      "high_confidence_errors": 67,
+      "calibration_error": 0.04546621167659757,
+      "confusion": [
+        [
+          188,
+          0,
+          4,
+          1,
+          0,
+          2,
+          0,
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          196,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          4,
+          1,
+          177,
+          5,
+          6,
+          1,
+          5,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          171,
+          1,
+          13,
+          8,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          194,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          18,
+          2,
+          168,
+          5,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          196,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          6,
+          3,
+          4,
+          0,
+          185,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          196,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          197
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 200,
+          "correct": 188,
+          "accuracy": 0.94
+        },
+        {
+          "name": "汽车",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "鸟",
+          "count": 200,
+          "correct": 177,
+          "accuracy": 0.885
+        },
+        {
+          "name": "猫",
+          "count": 200,
+          "correct": 171,
+          "accuracy": 0.855
+        },
+        {
+          "name": "鹿",
+          "count": 200,
+          "correct": 194,
+          "accuracy": 0.97
+        },
+        {
+          "name": "狗",
+          "count": 200,
+          "correct": 168,
+          "accuracy": 0.84
+        },
+        {
+          "name": "青蛙",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "马",
+          "count": 200,
+          "correct": 185,
+          "accuracy": 0.925
+        },
+        {
+          "name": "船",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "卡车",
+          "count": 200,
+          "correct": 197,
+          "accuracy": 0.985
+        }
+      ],
+      "epoch": 148,
+      "split": "confirm",
+      "config": {
+        "name": "cnn-lr0.1-wd0.0001-s66",
+        "arch": "cnn",
+        "pretrained": false,
+        "size": 32,
+        "epochs": 160,
+        "batch": 128,
+        "lr": 0.1,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 0,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "cifar"
+      },
+      "device": "cuda",
+      "parameters": 1148874,
+      "predict_seconds": 0.030630805529654026
+    },
+    {
+      "count": 2000,
+      "correct": 1901,
+      "accuracy": 0.9505,
+      "cross_entropy": 0.24168023467063904,
+      "high_confidence_errors": 54,
+      "calibration_error": 0.035459013998508454,
+      "confusion": [
+        [
+          196,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          196,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          4,
+          0,
+          181,
+          5,
+          2,
+          2,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          179,
+          2,
+          9,
+          5,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          1,
+          193,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          18,
+          0,
+          177,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          195,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          3,
+          0,
+          1,
+          0,
+          194,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          196,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          194
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "汽车",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "鸟",
+          "count": 200,
+          "correct": 181,
+          "accuracy": 0.905
+        },
+        {
+          "name": "猫",
+          "count": 200,
+          "correct": 179,
+          "accuracy": 0.895
+        },
+        {
+          "name": "鹿",
+          "count": 200,
+          "correct": 193,
+          "accuracy": 0.965
+        },
+        {
+          "name": "狗",
+          "count": 200,
+          "correct": 177,
+          "accuracy": 0.885
+        },
+        {
+          "name": "青蛙",
+          "count": 200,
+          "correct": 195,
+          "accuracy": 0.975
+        },
+        {
+          "name": "马",
+          "count": 200,
+          "correct": 194,
+          "accuracy": 0.97
+        },
+        {
+          "name": "船",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "卡车",
+          "count": 200,
+          "correct": 194,
+          "accuracy": 0.97
+        }
+      ],
+      "epoch": 141,
+      "split": "confirm",
+      "config": {
+        "name": "resnet32-lr0.1-wd0.0001-s66",
+        "arch": "resnet32",
+        "pretrained": false,
+        "size": 32,
+        "epochs": 160,
+        "batch": 128,
+        "lr": 0.1,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 0,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "cifar"
+      },
+      "device": "cuda",
+      "parameters": 11173962,
+      "predict_seconds": 0.05451602675020695
+    },
+    {
+      "count": 2000,
+      "correct": 1838,
+      "accuracy": 0.919,
+      "cross_entropy": 0.3559929132461548,
+      "high_confidence_errors": 78,
+      "calibration_error": 0.05521146604418756,
+      "confusion": [
+        [
+          185,
+          1,
+          6,
+          1,
+          0,
+          2,
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          191,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          3
+        ],
+        [
+          2,
+          1,
+          182,
+          6,
+          2,
+          3,
+          3,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          165,
+          5,
+          16,
+          6,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          1,
+          191,
+          1,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          26,
+          3,
+          157,
+          2,
+          10,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          0,
+          0,
+          193,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          4,
+          2,
+          1,
+          1,
+          188,
+          1,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          192,
+          2
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          194
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 200,
+          "correct": 185,
+          "accuracy": 0.925
+        },
+        {
+          "name": "汽车",
+          "count": 200,
+          "correct": 191,
+          "accuracy": 0.955
+        },
+        {
+          "name": "鸟",
+          "count": 200,
+          "correct": 182,
+          "accuracy": 0.91
+        },
+        {
+          "name": "猫",
+          "count": 200,
+          "correct": 165,
+          "accuracy": 0.825
+        },
+        {
+          "name": "鹿",
+          "count": 200,
+          "correct": 191,
+          "accuracy": 0.955
+        },
+        {
+          "name": "狗",
+          "count": 200,
+          "correct": 157,
+          "accuracy": 0.785
+        },
+        {
+          "name": "青蛙",
+          "count": 200,
+          "correct": 193,
+          "accuracy": 0.965
+        },
+        {
+          "name": "马",
+          "count": 200,
+          "correct": 188,
+          "accuracy": 0.94
+        },
+        {
+          "name": "船",
+          "count": 200,
+          "correct": 192,
+          "accuracy": 0.96
+        },
+        {
+          "name": "卡车",
+          "count": 200,
+          "correct": 194,
+          "accuracy": 0.97
+        }
+      ],
+      "epoch": 64,
+      "split": "confirm",
+      "config": {
+        "name": "resnet-random-lr0.03-wd0.0001-s66",
+        "arch": "resnet",
+        "pretrained": false,
+        "size": 96,
+        "epochs": 80,
+        "batch": 128,
+        "lr": 0.03,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 11181642,
+      "predict_seconds": 0.06391499750316143
+    },
+    {
+      "count": 2000,
+      "correct": 1916,
+      "accuracy": 0.958,
+      "cross_entropy": 0.19670774042606354,
+      "high_confidence_errors": 41,
+      "calibration_error": 0.02770816366374492,
+      "confusion": [
+        [
+          194,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          195,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          2,
+          0,
+          186,
+          4,
+          4,
+          1,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          183,
+          1,
+          9,
+          4,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          192,
+          1,
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          11,
+          2,
+          182,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          1,
+          0,
+          195,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          196,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          195,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          198
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 200,
+          "correct": 194,
+          "accuracy": 0.97
+        },
+        {
+          "name": "汽车",
+          "count": 200,
+          "correct": 195,
+          "accuracy": 0.975
+        },
+        {
+          "name": "鸟",
+          "count": 200,
+          "correct": 186,
+          "accuracy": 0.93
+        },
+        {
+          "name": "猫",
+          "count": 200,
+          "correct": 183,
+          "accuracy": 0.915
+        },
+        {
+          "name": "鹿",
+          "count": 200,
+          "correct": 192,
+          "accuracy": 0.96
+        },
+        {
+          "name": "狗",
+          "count": 200,
+          "correct": 182,
+          "accuracy": 0.91
+        },
+        {
+          "name": "青蛙",
+          "count": 200,
+          "correct": 195,
+          "accuracy": 0.975
+        },
+        {
+          "name": "马",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "船",
+          "count": 200,
+          "correct": 195,
+          "accuracy": 0.975
+        },
+        {
+          "name": "卡车",
+          "count": 200,
+          "correct": 198,
+          "accuracy": 0.99
+        }
+      ],
+      "epoch": 77,
+      "split": "confirm",
+      "config": {
+        "name": "resnet-pretrained-lr0.01-wd0.0001-s66",
+        "arch": "resnet",
+        "pretrained": true,
+        "size": 96,
+        "epochs": 80,
+        "batch": 128,
+        "lr": 0.01,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 11181642,
+      "predict_seconds": 0.034164258278906345
+    },
+    {
+      "count": 2000,
+      "correct": 1959,
+      "accuracy": 0.9795,
+      "cross_entropy": 0.09594570845365524,
+      "high_confidence_errors": 22,
+      "calibration_error": 0.013711801245808548,
+      "confusion": [
+        [
+          196,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          196,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          191,
+          1,
+          6,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          198,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          1,
+          187,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          198,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          197,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          199,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          199
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "汽车",
+          "count": 200,
+          "correct": 198,
+          "accuracy": 0.99
+        },
+        {
+          "name": "鸟",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "猫",
+          "count": 200,
+          "correct": 191,
+          "accuracy": 0.955
+        },
+        {
+          "name": "鹿",
+          "count": 200,
+          "correct": 198,
+          "accuracy": 0.99
+        },
+        {
+          "name": "狗",
+          "count": 200,
+          "correct": 187,
+          "accuracy": 0.935
+        },
+        {
+          "name": "青蛙",
+          "count": 200,
+          "correct": 198,
+          "accuracy": 0.99
+        },
+        {
+          "name": "马",
+          "count": 200,
+          "correct": 197,
+          "accuracy": 0.985
+        },
+        {
+          "name": "船",
+          "count": 200,
+          "correct": 199,
+          "accuracy": 0.995
+        },
+        {
+          "name": "卡车",
+          "count": 200,
+          "correct": 199,
+          "accuracy": 0.995
+        }
+      ],
+      "epoch": 41,
+      "split": "confirm",
+      "config": {
+        "name": "resnet50-pretrained-128-s66",
+        "arch": "resnet50",
+        "pretrained": true,
+        "size": 128,
+        "epochs": 60,
+        "batch": 128,
+        "lr": 0.015,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 3.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 23528522,
+      "predict_seconds": 0.24037184473127127
+    },
+    {
+      "count": 2000,
+      "correct": 1794,
+      "accuracy": 0.897,
+      "cross_entropy": 0.43634921312332153,
+      "high_confidence_errors": 95,
+      "calibration_error": 0.06864924050867555,
+      "confusion": [
+        [
+          185,
+          1,
+          4,
+          3,
+          0,
+          2,
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          190,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          6,
+          0,
+          171,
+          3,
+          3,
+          10,
+          6,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          160,
+          1,
+          17,
+          9,
+          1,
+          3,
+          3
+        ],
+        [
+          4,
+          0,
+          2,
+          6,
+          180,
+          3,
+          3,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          31,
+          6,
+          155,
+          2,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          6,
+          2,
+          0,
+          191,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          8,
+          2,
+          1,
+          181,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          191,
+          4
+        ],
+        [
+          2,
+          5,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          190
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 200,
+          "correct": 185,
+          "accuracy": 0.925
+        },
+        {
+          "name": "汽车",
+          "count": 200,
+          "correct": 190,
+          "accuracy": 0.95
+        },
+        {
+          "name": "鸟",
+          "count": 200,
+          "correct": 171,
+          "accuracy": 0.855
+        },
+        {
+          "name": "猫",
+          "count": 200,
+          "correct": 160,
+          "accuracy": 0.8
+        },
+        {
+          "name": "鹿",
+          "count": 200,
+          "correct": 180,
+          "accuracy": 0.9
+        },
+        {
+          "name": "狗",
+          "count": 200,
+          "correct": 155,
+          "accuracy": 0.775
+        },
+        {
+          "name": "青蛙",
+          "count": 200,
+          "correct": 191,
+          "accuracy": 0.955
+        },
+        {
+          "name": "马",
+          "count": 200,
+          "correct": 181,
+          "accuracy": 0.905
+        },
+        {
+          "name": "船",
+          "count": 200,
+          "correct": 191,
+          "accuracy": 0.955
+        },
+        {
+          "name": "卡车",
+          "count": 200,
+          "correct": 190,
+          "accuracy": 0.95
+        }
+      ],
+      "epoch": 79,
+      "split": "confirm",
+      "config": {
+        "name": "resnet-random-lr0.01-wd0.0001-s66",
+        "arch": "resnet",
+        "pretrained": false,
+        "size": 96,
+        "epochs": 80,
+        "batch": 128,
+        "lr": 0.01,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 11181642,
+      "predict_seconds": 0.03247462399303913
+    },
+    {
+      "count": 2000,
+      "correct": 1927,
+      "accuracy": 0.9635,
+      "cross_entropy": 0.1534726619720459,
+      "high_confidence_errors": 15,
+      "calibration_error": 0.043602600567042814,
+      "confusion": [
+        [
+          196,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          189,
+          3,
+          2,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          183,
+          1,
+          6,
+          4,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          196,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          15,
+          1,
+          181,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          1,
+          0,
+          196,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          0,
+          1,
+          0,
+          195,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          196,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          197
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "汽车",
+          "count": 200,
+          "correct": 198,
+          "accuracy": 0.99
+        },
+        {
+          "name": "鸟",
+          "count": 200,
+          "correct": 189,
+          "accuracy": 0.945
+        },
+        {
+          "name": "猫",
+          "count": 200,
+          "correct": 183,
+          "accuracy": 0.915
+        },
+        {
+          "name": "鹿",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "狗",
+          "count": 200,
+          "correct": 181,
+          "accuracy": 0.905
+        },
+        {
+          "name": "青蛙",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "马",
+          "count": 200,
+          "correct": 195,
+          "accuracy": 0.975
+        },
+        {
+          "name": "船",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "卡车",
+          "count": 200,
+          "correct": 197,
+          "accuracy": 0.985
+        }
+      ],
+      "epoch": 50,
+      "split": "confirm",
+      "config": {
+        "name": "resnet-pretrained-lr0.01-wd0.0001-s66-smooth0.05",
+        "arch": "resnet",
+        "pretrained": true,
+        "size": 96,
+        "epochs": 80,
+        "batch": 128,
+        "lr": 0.01,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.05,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 11181642,
+      "predict_seconds": 0.03249105717986822
+    },
+    {
+      "count": 2000,
+      "correct": 1859,
+      "accuracy": 0.9295,
+      "cross_entropy": 0.3345712423324585,
+      "high_confidence_errors": 68,
+      "calibration_error": 0.046525191530585285,
+      "confusion": [
+        [
+          188,
+          1,
+          4,
+          0,
+          0,
+          1,
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          196,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          7,
+          1,
+          176,
+          6,
+          4,
+          0,
+          5,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          174,
+          3,
+          11,
+          5,
+          0,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          186,
+          2,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          16,
+          6,
+          172,
+          0,
+          4,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          2,
+          0,
+          194,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          3,
+          1,
+          1,
+          0,
+          190,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          194,
+          2
+        ],
+        [
+          3,
+          5,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          189
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 200,
+          "correct": 188,
+          "accuracy": 0.94
+        },
+        {
+          "name": "汽车",
+          "count": 200,
+          "correct": 196,
+          "accuracy": 0.98
+        },
+        {
+          "name": "鸟",
+          "count": 200,
+          "correct": 176,
+          "accuracy": 0.88
+        },
+        {
+          "name": "猫",
+          "count": 200,
+          "correct": 174,
+          "accuracy": 0.87
+        },
+        {
+          "name": "鹿",
+          "count": 200,
+          "correct": 186,
+          "accuracy": 0.93
+        },
+        {
+          "name": "狗",
+          "count": 200,
+          "correct": 172,
+          "accuracy": 0.86
+        },
+        {
+          "name": "青蛙",
+          "count": 200,
+          "correct": 194,
+          "accuracy": 0.97
+        },
+        {
+          "name": "马",
+          "count": 200,
+          "correct": 190,
+          "accuracy": 0.95
+        },
+        {
+          "name": "船",
+          "count": 200,
+          "correct": 194,
+          "accuracy": 0.97
+        },
+        {
+          "name": "卡车",
+          "count": 200,
+          "correct": 189,
+          "accuracy": 0.945
+        }
+      ],
+      "epoch": 125,
+      "split": "confirm",
+      "config": {
+        "name": "cnn-blur-first-s66",
+        "arch": "cnn_blur",
+        "pretrained": false,
+        "size": 32,
+        "epochs": 160,
+        "batch": 128,
+        "lr": 0.1,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 0,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "cifar"
+      },
+      "device": "cuda",
+      "parameters": 1148874,
+      "predict_seconds": 0.019664938561618328
+    }
+  ],
+  "test": [
+    {
+      "count": 10000,
+      "correct": 9242,
+      "accuracy": 0.9242,
+      "cross_entropy": 0.3414767384529114,
+      "high_confidence_errors": 365,
+      "calibration_error": 0.04919417033791547,
+      "confusion": [
+        [
+          941,
+          6,
+          13,
+          5,
+          1,
+          0,
+          1,
+          1,
+          16,
+          16
+        ],
+        [
+          6,
+          961,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          6,
+          23
+        ],
+        [
+          20,
+          1,
+          895,
+          16,
+          26,
+          12,
+          24,
+          4,
+          1,
+          1
+        ],
+        [
+          8,
+          2,
+          23,
+          837,
+          17,
+          72,
+          20,
+          10,
+          5,
+          6
+        ],
+        [
+          2,
+          0,
+          16,
+          17,
+          932,
+          11,
+          11,
+          10,
+          0,
+          1
+        ],
+        [
+          5,
+          2,
+          9,
+          57,
+          17,
+          893,
+          6,
+          9,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          15,
+          23,
+          2,
+          6,
+          947,
+          2,
+          0,
+          1
+        ],
+        [
+          6,
+          0,
+          7,
+          14,
+          11,
+          16,
+          1,
+          939,
+          3,
+          3
+        ],
+        [
+          23,
+          4,
+          3,
+          3,
+          0,
+          0,
+          2,
+          0,
+          958,
+          7
+        ],
+        [
+          9,
+          37,
+          1,
+          5,
+          0,
+          2,
+          0,
+          1,
+          6,
+          939
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 1000,
+          "correct": 941,
+          "accuracy": 0.941
+        },
+        {
+          "name": "汽车",
+          "count": 1000,
+          "correct": 961,
+          "accuracy": 0.961
+        },
+        {
+          "name": "鸟",
+          "count": 1000,
+          "correct": 895,
+          "accuracy": 0.895
+        },
+        {
+          "name": "猫",
+          "count": 1000,
+          "correct": 837,
+          "accuracy": 0.837
+        },
+        {
+          "name": "鹿",
+          "count": 1000,
+          "correct": 932,
+          "accuracy": 0.932
+        },
+        {
+          "name": "狗",
+          "count": 1000,
+          "correct": 893,
+          "accuracy": 0.893
+        },
+        {
+          "name": "青蛙",
+          "count": 1000,
+          "correct": 947,
+          "accuracy": 0.947
+        },
+        {
+          "name": "马",
+          "count": 1000,
+          "correct": 939,
+          "accuracy": 0.939
+        },
+        {
+          "name": "船",
+          "count": 1000,
+          "correct": 958,
+          "accuracy": 0.958
+        },
+        {
+          "name": "卡车",
+          "count": 1000,
+          "correct": 939,
+          "accuracy": 0.939
+        }
+      ],
+      "epoch": 148,
+      "split": "test",
+      "config": {
+        "name": "cnn-lr0.1-wd0.0001-s66",
+        "arch": "cnn",
+        "pretrained": false,
+        "size": 32,
+        "epochs": 160,
+        "batch": 128,
+        "lr": 0.1,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 0,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "cifar"
+      },
+      "device": "cuda",
+      "parameters": 1148874,
+      "predict_seconds": 0.08008422702550888
+    },
+    {
+      "count": 10000,
+      "correct": 9434,
+      "accuracy": 0.9434,
+      "cross_entropy": 0.29264745116233826,
+      "high_confidence_errors": 323,
+      "calibration_error": 0.039741762447357186,
+      "confusion": [
+        [
+          953,
+          5,
+          11,
+          8,
+          2,
+          0,
+          1,
+          1,
+          16,
+          3
+        ],
+        [
+          1,
+          981,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          15
+        ],
+        [
+          14,
+          0,
+          921,
+          12,
+          17,
+          14,
+          16,
+          5,
+          1,
+          0
+        ],
+        [
+          7,
+          1,
+          18,
+          867,
+          14,
+          73,
+          14,
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          0,
+          7,
+          13,
+          951,
+          9,
+          6,
+          9,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          6,
+          41,
+          15,
+          927,
+          4,
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          7,
+          22,
+          1,
+          2,
+          961,
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          3,
+          7,
+          9,
+          18,
+          1,
+          957,
+          1,
+          0
+        ],
+        [
+          19,
+          6,
+          4,
+          3,
+          2,
+          0,
+          2,
+          0,
+          957,
+          7
+        ],
+        [
+          4,
+          23,
+          0,
+          4,
+          0,
+          0,
+          1,
+          0,
+          9,
+          959
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 1000,
+          "correct": 953,
+          "accuracy": 0.953
+        },
+        {
+          "name": "汽车",
+          "count": 1000,
+          "correct": 981,
+          "accuracy": 0.981
+        },
+        {
+          "name": "鸟",
+          "count": 1000,
+          "correct": 921,
+          "accuracy": 0.921
+        },
+        {
+          "name": "猫",
+          "count": 1000,
+          "correct": 867,
+          "accuracy": 0.867
+        },
+        {
+          "name": "鹿",
+          "count": 1000,
+          "correct": 951,
+          "accuracy": 0.951
+        },
+        {
+          "name": "狗",
+          "count": 1000,
+          "correct": 927,
+          "accuracy": 0.927
+        },
+        {
+          "name": "青蛙",
+          "count": 1000,
+          "correct": 961,
+          "accuracy": 0.961
+        },
+        {
+          "name": "马",
+          "count": 1000,
+          "correct": 957,
+          "accuracy": 0.957
+        },
+        {
+          "name": "船",
+          "count": 1000,
+          "correct": 957,
+          "accuracy": 0.957
+        },
+        {
+          "name": "卡车",
+          "count": 1000,
+          "correct": 959,
+          "accuracy": 0.959
+        }
+      ],
+      "epoch": 141,
+      "split": "test",
+      "config": {
+        "name": "resnet32-lr0.1-wd0.0001-s66",
+        "arch": "resnet32",
+        "pretrained": false,
+        "size": 32,
+        "epochs": 160,
+        "batch": 128,
+        "lr": 0.1,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 0,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "cifar"
+      },
+      "device": "cuda",
+      "parameters": 11173962,
+      "predict_seconds": 0.1898923246189952
+    },
+    {
+      "count": 10000,
+      "correct": 9116,
+      "accuracy": 0.9116,
+      "cross_entropy": 0.4354320168495178,
+      "high_confidence_errors": 497,
+      "calibration_error": 0.06295511401891705,
+      "confusion": [
+        [
+          923,
+          5,
+          16,
+          6,
+          3,
+          1,
+          4,
+          2,
+          25,
+          15
+        ],
+        [
+          7,
+          960,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          7,
+          24
+        ],
+        [
+          20,
+          2,
+          880,
+          26,
+          26,
+          11,
+          19,
+          10,
+          5,
+          1
+        ],
+        [
+          5,
+          2,
+          24,
+          819,
+          28,
+          86,
+          19,
+          11,
+          3,
+          3
+        ],
+        [
+          4,
+          1,
+          21,
+          23,
+          921,
+          8,
+          7,
+          13,
+          1,
+          1
+        ],
+        [
+          4,
+          0,
+          16,
+          87,
+          17,
+          855,
+          6,
+          12,
+          2,
+          1
+        ],
+        [
+          7,
+          0,
+          20,
+          27,
+          2,
+          4,
+          933,
+          3,
+          1,
+          3
+        ],
+        [
+          8,
+          0,
+          13,
+          8,
+          19,
+          15,
+          1,
+          933,
+          1,
+          2
+        ],
+        [
+          23,
+          4,
+          4,
+          5,
+          1,
+          1,
+          1,
+          0,
+          954,
+          7
+        ],
+        [
+          10,
+          28,
+          1,
+          4,
+          2,
+          1,
+          2,
+          1,
+          13,
+          938
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 1000,
+          "correct": 923,
+          "accuracy": 0.923
+        },
+        {
+          "name": "汽车",
+          "count": 1000,
+          "correct": 960,
+          "accuracy": 0.96
+        },
+        {
+          "name": "鸟",
+          "count": 1000,
+          "correct": 880,
+          "accuracy": 0.88
+        },
+        {
+          "name": "猫",
+          "count": 1000,
+          "correct": 819,
+          "accuracy": 0.819
+        },
+        {
+          "name": "鹿",
+          "count": 1000,
+          "correct": 921,
+          "accuracy": 0.921
+        },
+        {
+          "name": "狗",
+          "count": 1000,
+          "correct": 855,
+          "accuracy": 0.855
+        },
+        {
+          "name": "青蛙",
+          "count": 1000,
+          "correct": 933,
+          "accuracy": 0.933
+        },
+        {
+          "name": "马",
+          "count": 1000,
+          "correct": 933,
+          "accuracy": 0.933
+        },
+        {
+          "name": "船",
+          "count": 1000,
+          "correct": 954,
+          "accuracy": 0.954
+        },
+        {
+          "name": "卡车",
+          "count": 1000,
+          "correct": 938,
+          "accuracy": 0.938
+        }
+      ],
+      "epoch": 64,
+      "split": "test",
+      "config": {
+        "name": "resnet-random-lr0.03-wd0.0001-s66",
+        "arch": "resnet",
+        "pretrained": false,
+        "size": 96,
+        "epochs": 80,
+        "batch": 128,
+        "lr": 0.03,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 11181642,
+      "predict_seconds": 0.19445760920643806
+    },
+    {
+      "count": 10000,
+      "correct": 9563,
+      "accuracy": 0.9563,
+      "cross_entropy": 0.2217688262462616,
+      "high_confidence_errors": 251,
+      "calibration_error": 0.029716466906666773,
+      "confusion": [
+        [
+          965,
+          2,
+          5,
+          4,
+          0,
+          0,
+          1,
+          1,
+          19,
+          3
+        ],
+        [
+          0,
+          978,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          19
+        ],
+        [
+          7,
+          0,
+          941,
+          7,
+          20,
+          11,
+          11,
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          14,
+          893,
+          8,
+          60,
+          12,
+          6,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          7,
+          15,
+          961,
+          4,
+          3,
+          6,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          6,
+          44,
+          5,
+          925,
+          6,
+          11,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          7,
+          4,
+          2,
+          1,
+          985,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          4,
+          2,
+          6,
+          8,
+          1,
+          972,
+          2,
+          0
+        ],
+        [
+          9,
+          2,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          980,
+          2
+        ],
+        [
+          4,
+          26,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          4,
+          963
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 1000,
+          "correct": 965,
+          "accuracy": 0.965
+        },
+        {
+          "name": "汽车",
+          "count": 1000,
+          "correct": 978,
+          "accuracy": 0.978
+        },
+        {
+          "name": "鸟",
+          "count": 1000,
+          "correct": 941,
+          "accuracy": 0.941
+        },
+        {
+          "name": "猫",
+          "count": 1000,
+          "correct": 893,
+          "accuracy": 0.893
+        },
+        {
+          "name": "鹿",
+          "count": 1000,
+          "correct": 961,
+          "accuracy": 0.961
+        },
+        {
+          "name": "狗",
+          "count": 1000,
+          "correct": 925,
+          "accuracy": 0.925
+        },
+        {
+          "name": "青蛙",
+          "count": 1000,
+          "correct": 985,
+          "accuracy": 0.985
+        },
+        {
+          "name": "马",
+          "count": 1000,
+          "correct": 972,
+          "accuracy": 0.972
+        },
+        {
+          "name": "船",
+          "count": 1000,
+          "correct": 980,
+          "accuracy": 0.98
+        },
+        {
+          "name": "卡车",
+          "count": 1000,
+          "correct": 963,
+          "accuracy": 0.963
+        }
+      ],
+      "epoch": 77,
+      "split": "test",
+      "config": {
+        "name": "resnet-pretrained-lr0.01-wd0.0001-s66",
+        "arch": "resnet",
+        "pretrained": true,
+        "size": 96,
+        "epochs": 80,
+        "batch": 128,
+        "lr": 0.01,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 11181642,
+      "predict_seconds": 0.16071410663425922
+    },
+    {
+      "count": 10000,
+      "correct": 9742,
+      "accuracy": 0.9742,
+      "cross_entropy": 0.12224356830120087,
+      "high_confidence_errors": 145,
+      "calibration_error": 0.017986986669897995,
+      "confusion": [
+        [
+          979,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          1,
+          13,
+          3
+        ],
+        [
+          1,
+          986,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          11
+        ],
+        [
+          3,
+          0,
+          966,
+          4,
+          12,
+          5,
+          7,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          944,
+          6,
+          34,
+          2,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          6,
+          4,
+          984,
+          1,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          43,
+          7,
+          944,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          5,
+          1,
+          1,
+          990,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          9,
+          4,
+          0,
+          985,
+          0,
+          0
+        ],
+        [
+          5,
+          1,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          985,
+          5
+        ],
+        [
+          2,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          979
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 1000,
+          "correct": 979,
+          "accuracy": 0.979
+        },
+        {
+          "name": "汽车",
+          "count": 1000,
+          "correct": 986,
+          "accuracy": 0.986
+        },
+        {
+          "name": "鸟",
+          "count": 1000,
+          "correct": 966,
+          "accuracy": 0.966
+        },
+        {
+          "name": "猫",
+          "count": 1000,
+          "correct": 944,
+          "accuracy": 0.944
+        },
+        {
+          "name": "鹿",
+          "count": 1000,
+          "correct": 984,
+          "accuracy": 0.984
+        },
+        {
+          "name": "狗",
+          "count": 1000,
+          "correct": 944,
+          "accuracy": 0.944
+        },
+        {
+          "name": "青蛙",
+          "count": 1000,
+          "correct": 990,
+          "accuracy": 0.99
+        },
+        {
+          "name": "马",
+          "count": 1000,
+          "correct": 985,
+          "accuracy": 0.985
+        },
+        {
+          "name": "船",
+          "count": 1000,
+          "correct": 985,
+          "accuracy": 0.985
+        },
+        {
+          "name": "卡车",
+          "count": 1000,
+          "correct": 979,
+          "accuracy": 0.979
+        }
+      ],
+      "epoch": 41,
+      "split": "test",
+      "config": {
+        "name": "resnet50-pretrained-128-s66",
+        "arch": "resnet50",
+        "pretrained": true,
+        "size": 128,
+        "epochs": 60,
+        "batch": 128,
+        "lr": 0.015,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 3.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 23528522,
+      "predict_seconds": 0.8530494272708893
+    },
+    {
+      "count": 10000,
+      "correct": 8996,
+      "accuracy": 0.8996,
+      "cross_entropy": 0.4573533236980438,
+      "high_confidence_errors": 481,
+      "calibration_error": 0.06609742283523087,
+      "confusion": [
+        [
+          905,
+          9,
+          18,
+          11,
+          2,
+          2,
+          4,
+          5,
+          27,
+          17
+        ],
+        [
+          5,
+          962,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          6,
+          23
+        ],
+        [
+          23,
+          2,
+          838,
+          31,
+          33,
+          28,
+          26,
+          12,
+          5,
+          2
+        ],
+        [
+          10,
+          0,
+          22,
+          790,
+          31,
+          103,
+          24,
+          12,
+          6,
+          2
+        ],
+        [
+          3,
+          1,
+          18,
+          21,
+          905,
+          14,
+          15,
+          20,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          14,
+          83,
+          21,
+          853,
+          5,
+          15,
+          1,
+          4
+        ],
+        [
+          6,
+          2,
+          18,
+          29,
+          7,
+          7,
+          926,
+          0,
+          2,
+          3
+        ],
+        [
+          5,
+          0,
+          11,
+          18,
+          19,
+          24,
+          1,
+          917,
+          0,
+          5
+        ],
+        [
+          23,
+          3,
+          5,
+          4,
+          1,
+          0,
+          2,
+          2,
+          953,
+          7
+        ],
+        [
+          7,
+          24,
+          4,
+          2,
+          1,
+          3,
+          1,
+          0,
+          11,
+          947
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 1000,
+          "correct": 905,
+          "accuracy": 0.905
+        },
+        {
+          "name": "汽车",
+          "count": 1000,
+          "correct": 962,
+          "accuracy": 0.962
+        },
+        {
+          "name": "鸟",
+          "count": 1000,
+          "correct": 838,
+          "accuracy": 0.838
+        },
+        {
+          "name": "猫",
+          "count": 1000,
+          "correct": 790,
+          "accuracy": 0.79
+        },
+        {
+          "name": "鹿",
+          "count": 1000,
+          "correct": 905,
+          "accuracy": 0.905
+        },
+        {
+          "name": "狗",
+          "count": 1000,
+          "correct": 853,
+          "accuracy": 0.853
+        },
+        {
+          "name": "青蛙",
+          "count": 1000,
+          "correct": 926,
+          "accuracy": 0.926
+        },
+        {
+          "name": "马",
+          "count": 1000,
+          "correct": 917,
+          "accuracy": 0.917
+        },
+        {
+          "name": "船",
+          "count": 1000,
+          "correct": 953,
+          "accuracy": 0.953
+        },
+        {
+          "name": "卡车",
+          "count": 1000,
+          "correct": 947,
+          "accuracy": 0.947
+        }
+      ],
+      "epoch": 79,
+      "split": "test",
+      "config": {
+        "name": "resnet-random-lr0.01-wd0.0001-s66",
+        "arch": "resnet",
+        "pretrained": false,
+        "size": 96,
+        "epochs": 80,
+        "batch": 128,
+        "lr": 0.01,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 11181642,
+      "predict_seconds": 0.16420467663556337
+    },
+    {
+      "count": 10000,
+      "correct": 9569,
+      "accuracy": 0.9569,
+      "cross_entropy": 0.1842106133699417,
+      "high_confidence_errors": 93,
+      "calibration_error": 0.03711757505685092,
+      "confusion": [
+        [
+          967,
+          1,
+          5,
+          0,
+          1,
+          0,
+          0,
+          1,
+          19,
+          6
+        ],
+        [
+          1,
+          987,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          11
+        ],
+        [
+          8,
+          0,
+          949,
+          5,
+          14,
+          10,
+          11,
+          3,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          9,
+          901,
+          7,
+          57,
+          12,
+          5,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          8,
+          16,
+          955,
+          7,
+          3,
+          10,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          4,
+          52,
+          5,
+          921,
+          3,
+          10,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          7,
+          5,
+          2,
+          0,
+          983,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          2,
+          3,
+          9,
+          8,
+          0,
+          970,
+          1,
+          0
+        ],
+        [
+          10,
+          3,
+          4,
+          1,
+          0,
+          1,
+          0,
+          0,
+          975,
+          6
+        ],
+        [
+          5,
+          28,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          961
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 1000,
+          "correct": 967,
+          "accuracy": 0.967
+        },
+        {
+          "name": "汽车",
+          "count": 1000,
+          "correct": 987,
+          "accuracy": 0.987
+        },
+        {
+          "name": "鸟",
+          "count": 1000,
+          "correct": 949,
+          "accuracy": 0.949
+        },
+        {
+          "name": "猫",
+          "count": 1000,
+          "correct": 901,
+          "accuracy": 0.901
+        },
+        {
+          "name": "鹿",
+          "count": 1000,
+          "correct": 955,
+          "accuracy": 0.955
+        },
+        {
+          "name": "狗",
+          "count": 1000,
+          "correct": 921,
+          "accuracy": 0.921
+        },
+        {
+          "name": "青蛙",
+          "count": 1000,
+          "correct": 983,
+          "accuracy": 0.983
+        },
+        {
+          "name": "马",
+          "count": 1000,
+          "correct": 970,
+          "accuracy": 0.97
+        },
+        {
+          "name": "船",
+          "count": 1000,
+          "correct": 975,
+          "accuracy": 0.975
+        },
+        {
+          "name": "卡车",
+          "count": 1000,
+          "correct": 961,
+          "accuracy": 0.961
+        }
+      ],
+      "epoch": 50,
+      "split": "test",
+      "config": {
+        "name": "resnet-pretrained-lr0.01-wd0.0001-s66-smooth0.05",
+        "arch": "resnet",
+        "pretrained": true,
+        "size": 96,
+        "epochs": 80,
+        "batch": 128,
+        "lr": 0.01,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.05,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "device": "cuda",
+      "parameters": 11181642,
+      "predict_seconds": 0.1606278158724308
+    },
+    {
+      "count": 10000,
+      "correct": 9262,
+      "accuracy": 0.9262,
+      "cross_entropy": 0.33564603328704834,
+      "high_confidence_errors": 349,
+      "calibration_error": 0.04617216845750807,
+      "confusion": [
+        [
+          938,
+          7,
+          13,
+          6,
+          4,
+          0,
+          4,
+          2,
+          18,
+          8
+        ],
+        [
+          5,
+          971,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          4,
+          17
+        ],
+        [
+          24,
+          0,
+          877,
+          23,
+          25,
+          17,
+          22,
+          8,
+          3,
+          1
+        ],
+        [
+          10,
+          0,
+          9,
+          858,
+          20,
+          63,
+          20,
+          8,
+          3,
+          9
+        ],
+        [
+          3,
+          0,
+          9,
+          15,
+          947,
+          3,
+          8,
+          13,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          7,
+          81,
+          18,
+          867,
+          6,
+          12,
+          1,
+          4
+        ],
+        [
+          6,
+          1,
+          12,
+          20,
+          2,
+          2,
+          954,
+          2,
+          0,
+          1
+        ],
+        [
+          5,
+          0,
+          3,
+          12,
+          13,
+          19,
+          0,
+          947,
+          1,
+          0
+        ],
+        [
+          20,
+          4,
+          3,
+          3,
+          0,
+          1,
+          1,
+          0,
+          958,
+          10
+        ],
+        [
+          9,
+          29,
+          1,
+          3,
+          1,
+          1,
+          0,
+          0,
+          11,
+          945
+        ]
+      ],
+      "per_class": [
+        {
+          "name": "飞机",
+          "count": 1000,
+          "correct": 938,
+          "accuracy": 0.938
+        },
+        {
+          "name": "汽车",
+          "count": 1000,
+          "correct": 971,
+          "accuracy": 0.971
+        },
+        {
+          "name": "鸟",
+          "count": 1000,
+          "correct": 877,
+          "accuracy": 0.877
+        },
+        {
+          "name": "猫",
+          "count": 1000,
+          "correct": 858,
+          "accuracy": 0.858
+        },
+        {
+          "name": "鹿",
+          "count": 1000,
+          "correct": 947,
+          "accuracy": 0.947
+        },
+        {
+          "name": "狗",
+          "count": 1000,
+          "correct": 867,
+          "accuracy": 0.867
+        },
+        {
+          "name": "青蛙",
+          "count": 1000,
+          "correct": 954,
+          "accuracy": 0.954
+        },
+        {
+          "name": "马",
+          "count": 1000,
+          "correct": 947,
+          "accuracy": 0.947
+        },
+        {
+          "name": "船",
+          "count": 1000,
+          "correct": 958,
+          "accuracy": 0.958
+        },
+        {
+          "name": "卡车",
+          "count": 1000,
+          "correct": 945,
+          "accuracy": 0.945
+        }
+      ],
+      "epoch": 125,
+      "split": "test",
+      "config": {
+        "name": "cnn-blur-first-s66",
+        "arch": "cnn_blur",
+        "pretrained": false,
+        "size": 32,
+        "epochs": 160,
+        "batch": 128,
+        "lr": 0.1,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 0,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "cifar"
+      },
+      "device": "cuda",
+      "parameters": 1148874,
+      "predict_seconds": 0.096387954428792
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "split": "confirm",
+  "training": [
+    {
+      "config": {
+        "name": "cnn-color-control-s66",
+        "arch": "cnn",
+        "pretrained": false,
+        "size": 32,
+        "epochs": 160,
+        "batch": 128,
+        "lr": 0.1,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 0,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "cifar",
+        "saturation": 0.0
+      },
+      "last_accuracy": 0.9283333333333333,
+      "best_accuracy": 0.9306666666666666,
+      "best_epoch": 148
+    },
+    {
+      "config": {
+        "name": "cnn-color-saturation-s66",
+        "arch": "cnn",
+        "pretrained": false,
+        "size": 32,
+        "epochs": 160,
+        "batch": 128,
+        "lr": 0.1,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 0,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "cifar",
+        "saturation": 0.5
+      },
+      "last_accuracy": 0.9266666666666666,
+      "best_accuracy": 0.9293333333333333,
+      "best_epoch": 153
+    }
+  ],
+  "conditions": [
+    {
+      "factor": 1.0,
+      "count": 2000,
+      "correct": [
+        1868,
+        1865
+      ],
+      "corrected": 55,
+      "new_errors": 58,
+      "delta": {
+        "gain": -0.0015,
+        "low": -0.0115,
+        "high": 0.00901249999999993,
+        "resamples": 2000
+      }
+    },
+    {
+      "factor": 0.65,
+      "count": 2000,
+      "correct": [
+        1855,
+        1858
+      ],
+      "corrected": 64,
+      "new_errors": 61,
+      "delta": {
+        "gain": 0.0015,
+        "low": -0.009,
+        "high": 0.012012499999999931,
+        "resamples": 2000
+      }
+    },
+    {
+      "factor": 1.35,
+      "count": 2000,
+      "correct": [
+        1860,
+        1859
+      ],
+      "corrected": 60,
+      "new_errors": 61,
+      "delta": {
+        "gain": -0.0005,
+        "low": -0.011,
+        "high": 0.0105,
+        "resamples": 2000
+      }
+    }
+  ],
+  "color_mean": [
+    0.92875,
+    0.92925
+  ],
+  "color_delta": {
+    "gain": 0.0005,
+    "low": -0.00875,
+    "high": 0.01025,
+    "resamples": 2000
+  },
+  "drop": [
+    0.005250000000000088,
+    0.003249999999999975
+  ],
+  "drop_reduction": {
+    "gain": 0.002,
+    "low": -0.0035,
+    "high": 0.0075,
+    "resamples": 2000
+  },
+  "both_clean_right": {
+    "count": 1810,
+    "lost": [
+      35,
+      20
+    ]
+  },
+  "feature_drift": {
+    "mean": [
+      0.005495185498148203,
+      0.002628957387059927
+    ],
+    "delta": {
+      "gain": -0.0028662283439189196,
+      "low": -0.00299852434694767,
+      "high": -0.0027508434362709523,
+      "resamples": 2000
+    }
+  }
+}

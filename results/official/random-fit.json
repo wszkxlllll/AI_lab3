@@ -1,0 +1,50 @@
+{
+  "winner": {
+    "config": {
+      "name": "resnet-random-lr0.03-wd0.0001-s66",
+      "arch": "resnet",
+      "pretrained": false,
+      "size": 96,
+      "epochs": 80,
+      "batch": 128,
+      "lr": 0.03,
+      "decay": 0.0001,
+      "dropout": 0.0,
+      "smooth": 0.0,
+      "seed": 66,
+      "warmup": 5,
+      "head_epochs": 2,
+      "head_scale": 1.0,
+      "padding": 4,
+      "normalization": "imagenet"
+    },
+    "last_accuracy": 0.912,
+    "best_accuracy": 0.915,
+    "best_epoch": 64
+  },
+  "runs": [
+    {
+      "config": {
+        "name": "resnet-random-lr0.03-wd0.0001-s66",
+        "arch": "resnet",
+        "pretrained": false,
+        "size": 96,
+        "epochs": 80,
+        "batch": 128,
+        "lr": 0.03,
+        "decay": 0.0001,
+        "dropout": 0.0,
+        "smooth": 0.0,
+        "seed": 66,
+        "warmup": 5,
+        "head_epochs": 2,
+        "head_scale": 1.0,
+        "padding": 4,
+        "normalization": "imagenet"
+      },
+      "last_accuracy": 0.912,
+      "best_accuracy": 0.915,
+      "best_epoch": 64
+    }
+  ]
+}

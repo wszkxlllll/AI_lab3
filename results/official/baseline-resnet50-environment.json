@@ -1,0 +1,13 @@
+{
+  "python": "3.12.3",
+  "pytorch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "cuda": "12.4",
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "files": {
+    "data.py": "c2efbb705e990a6f57685600d04ca2b97484dfda8ba90df281599fde06da3213",
+    "models.py": "1e0301a97a0214dc895eae19b5723e4ceb0b04269adcc05c4bdf10f53536b0ff",
+    "train.py": "8b676605f755d4f7d42105a8b21d747f35ed1d0000deca650306a8c46d581743",
+    "experiments.py": "737554c606cfc5001c4f32a672d5930a7f8b9867b64bb1a2d44d91ac81479d4a"
+  }
+}
